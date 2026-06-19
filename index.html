@@ -4,10 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Wiselee — The wise indulgence</title>
-  <meta name="description" content="Wiselee — Barres snacking premium à base de pâte de dattes, pressées à froid. Vegan · Sans gluten · Clean label. Lancement fin 2026." />
+  <meta name="description" content="Wiselee — Barres snacking premium à base de pâte de dattes, pressées à froid. Vegan · Sans gluten · Clean label · 100% naturelle. Lancement fin 2026." />
   <meta property="og:title" content="Wiselee — The wise indulgence" />
   <meta property="og:description" content="Barres snacking premium pressées à froid. Lancement fin 2026." />
   <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/wiselee-photo-presentation-marque-phase1-v1.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
@@ -17,7 +18,9 @@
 
   <!-- ────────────── NAV ────────────── -->
   <nav class="nav" id="nav">
-    <a href="#hero" class="nav-logo">W I S E L E E</a>
+    <a href="#hero" class="nav-logo" aria-label="Wiselee">
+      <img src="assets/wiselee-logo-primary-reverse.svg" alt="Wiselee" class="nav-logo-img" />
+    </a>
     <div class="nav-right">
       <div class="lang-switcher" role="group" aria-label="Langue / Language">
         <button class="lang-btn active" data-lang="fr" aria-pressed="true">FR</button>
@@ -32,9 +35,14 @@
 
   <!-- ────────────── HERO ────────────── -->
   <section class="hero" id="hero">
+    <img
+      src="assets/wiselee-photo-presentation-marque-phase1-v1.png"
+      alt="Wiselee — La gamme de barres premium ORIGINALS & BOTANICA"
+      class="hero-bg"
+    />
+    <div class="hero-scrim" aria-hidden="true"></div>
     <div class="hero-content">
       <span class="hero-prelaunch" data-i18n="hero_badge">Lancement fin 2026</span>
-      <p class="eyebrow" data-i18n="hero_eyebrow">Barre snacking premium · Cold-Pressed · 40g</p>
       <h1 class="hero-title">
         The wise<br /><em>indulgence.</em>
       </h1>
@@ -45,22 +53,57 @@
       <div class="hero-actions">
         <a href="#waitlist" class="cta-btn" data-i18n="hero_cta">Rejoindre la liste d'attente</a>
       </div>
-      <div class="hero-badges">
-        <span data-i18n="badge_vegan">Vegan</span>
-        <span data-i18n="badge_gf">Sans gluten</span>
-        <span data-i18n="badge_cold">Cold-Pressed</span>
-        <span data-i18n="badge_clean">Clean label</span>
-      </div>
     </div>
-    <div class="hero-visual">
-      <div class="hero-img-wrap">
-        <img
-          src="assets/packaging-v3.jpg"
-          alt="Wiselee Premium Date Bars"
-          class="hero-img"
-        />
-        <div class="hero-img-overlay"></div>
-      </div>
+  </section>
+
+  <!-- ────────────── ENGAGEMENTS ────────────── -->
+  <section class="engagements" id="engagements">
+    <div class="section-inner">
+      <p class="section-tag eng-tag" data-i18n="eng_tag">Nos engagements</p>
+      <ul class="eng-grid">
+        <li class="eng-item">
+          <span class="eng-icon" aria-hidden="true">
+            <svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3v22M4.48 8.5l19.04 11M23.52 8.5l-19.04 11"/><path d="M11.8 5.2 14 3l2.2 2.2M11.8 22.8 14 25l2.2-2.2"/></svg>
+          </span>
+          <span class="eng-label" data-i18n="eng_cold">Pressé à froid</span>
+        </li>
+        <li class="eng-item">
+          <span class="eng-icon" aria-hidden="true">
+            <svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 22V9"/><path d="M14 12.2 10.6 10.3M14 12.2 17.4 10.3M14 16 10.6 14.1M14 16 17.4 14.1M14 19.8 10.6 17.9M14 19.8 17.4 17.9"/><path d="M6 6.5 22 21.5"/></svg>
+          </span>
+          <span class="eng-label" data-i18n="eng_gf">Sans gluten</span>
+        </li>
+        <li class="eng-item">
+          <span class="eng-icon" aria-hidden="true">
+            <svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 19.5v-5"/><path d="M14 14.5c0-3 2.1-5.1 5.1-5.1 0 3-2.1 5.1-5.1 5.1Z"/><path d="M14 16.2c0-2.6-1.9-4.5-4.5-4.5 0 2.6 1.9 4.5 4.5 4.5Z"/><path d="M6.8 17.5a7.2 7.2 0 0 0 14.4 0"/></svg>
+          </span>
+          <span class="eng-label" data-i18n="eng_ethical">Approvisionnement éthique</span>
+        </li>
+        <li class="eng-item">
+          <span class="eng-icon" aria-hidden="true">
+            <svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="5" width="18" height="18" rx="3.5"/><path d="M9.8 14.2 12.7 17 18.4 11"/></svg>
+          </span>
+          <span class="eng-label" data-i18n="eng_clean">Clean label</span>
+        </li>
+        <li class="eng-item">
+          <span class="eng-icon" aria-hidden="true">
+            <svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4.8c2.2 3-2.2 5.4 0 8.4s-2.2 5.4 0 8.4"/><path d="M14 4.8c2.2 3-2.2 5.4 0 8.4s-2.2 5.4 0 8.4"/><path d="M19 4.8c2.2 3-2.2 5.4 0 8.4s-2.2 5.4 0 8.4"/></svg>
+          </span>
+          <span class="eng-label" data-i18n="eng_fibre">Source de fibres</span>
+        </li>
+        <li class="eng-item">
+          <span class="eng-icon" aria-hidden="true">
+            <svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 21.5C7 12.8 13.8 6.5 22 6.5c0 8.7-6.8 15-15 15Z"/><path d="M10.5 18C13.4 14.6 16.8 11.8 20.2 10.2"/></svg>
+          </span>
+          <span class="eng-label" data-i18n="eng_vegan">Vegan</span>
+        </li>
+        <li class="eng-item">
+          <span class="eng-icon" aria-hidden="true">
+            <svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="14" cy="14" r="11"/><text x="14" y="17.4" text-anchor="middle" font-family="Inter, sans-serif" font-size="8.4" font-weight="600" fill="currentColor" stroke="none">100%</text></svg>
+          </span>
+          <span class="eng-label" data-i18n="eng_natural">100% naturelle</span>
+        </li>
+      </ul>
     </div>
   </section>
 
@@ -134,9 +177,9 @@
       </div>
       <div class="gamme-visual-col originals-visual-col">
         <img
-          src="assets/packaging-v2.jpg"
-          alt="Wiselee Originals"
-          class="originals-img"
+          src="assets/wiselee-planche-o1-o2-3d-engagements-v2.png"
+          alt="Wiselee Originals — O1 Caramel Cajou & Fleur de sel, O2 Cacao & Noisette"
+          class="board-img originals-img"
         />
       </div>
     </div>
@@ -147,9 +190,9 @@
     <div class="gamme-inner reverse">
       <div class="gamme-visual-col">
         <img
-          src="assets/rose-pistache.jpg"
-          alt="Wiselee Botanica — B1 Rose Litchi & Pistache"
-          class="botanica-img"
+          src="assets/wiselee-planche-b1-b2-botanica-3d-engagements-v3.png"
+          alt="Wiselee Botanica — B1 Rose, Litchi & Pistache, B2 Hibiscus, Framboise & Abricot"
+          class="board-img botanica-img"
         />
       </div>
       <div class="gamme-text">
@@ -205,13 +248,6 @@
         Inscrivez-vous pour être informé·e en avant-première du lancement —
         disponibilité, points de vente et offre d'ouverture exclusive.
       </p>
-      <!--
-        INTÉGRATION EMAIL — à configurer avant la mise en ligne :
-        Option A — Formspree (gratuit, simple) : https://formspree.io → créer un form,
-                   remplacer REPLACE_WITH_YOUR_ID dans l'action ci-dessous.
-        Option B — Brevo (ex-Sendinblue, gratuit FR) : remplacer l'action par l'URL Brevo.
-        Option C — Mailchimp : remplacer action + ajouter les champs cachés requis.
-      -->
       <form
         class="waitlist-form"
         id="waitlist-form"
@@ -249,8 +285,8 @@
 
   <!-- ────────────── FOOTER ────────────── -->
   <footer class="footer">
-    <span class="footer-logo">W I S E L E E</span>
-    <span class="footer-claim">Vegan · Gluten-Free · Cold-Pressed · Clean Label</span>
+    <img src="assets/wiselee-logo-primary-reverse.svg" alt="Wiselee" class="footer-logo-img" />
+    <span class="footer-claim">Cold-Pressed · Vegan · Gluten-Free · 100% Natural · Clean Label</span>
     <span class="footer-copy">© 2026 Wiselee — The wise indulgence</span>
   </footer>
 
@@ -261,13 +297,16 @@
       fr: {
         nav_cta:          "Être prévenu·e",
         hero_badge:       "Lancement fin 2026",
-        hero_eyebrow:     "Barre snacking premium · Cold-Pressed · 40g",
         hero_sub:         "La première barre snacking premium pressée à froid, née de la datte Deglet Nour. Un liant naturel, des ingrédients d'exception, zéro compromis.",
         hero_cta:         "Rejoindre la liste d'attente",
-        badge_vegan:      "Vegan",
-        badge_gf:         "Sans gluten",
-        badge_cold:       "Cold-Pressed",
-        badge_clean:      "Clean label",
+        eng_tag:          "Nos engagements",
+        eng_cold:         "Pressé à froid",
+        eng_gf:           "Sans gluten",
+        eng_ethical:      "Approvisionnement éthique",
+        eng_clean:        "Clean label",
+        eng_fibre:        "Source de fibres",
+        eng_vegan:        "Vegan",
+        eng_natural:      "100% naturelle",
         concept_tag:      "Le produit",
         concept_title_1:  "Née de la datte.",
         concept_title_2:  "Portée par le goût.",
@@ -307,13 +346,16 @@
       en: {
         nav_cta:          "Join the waitlist",
         hero_badge:       "Launching late 2026",
-        hero_eyebrow:     "Premium snacking bar · Cold-Pressed · 40g",
         hero_sub:         "The first cold-pressed premium date bar, born from Deglet Nour. A natural binder, exceptional ingredients, zero compromise.",
         hero_cta:         "Join the waitlist",
-        badge_vegan:      "Vegan",
-        badge_gf:         "Gluten-free",
-        badge_cold:       "Cold-Pressed",
-        badge_clean:      "Clean label",
+        eng_tag:          "Our commitments",
+        eng_cold:         "Cold-Pressed",
+        eng_gf:           "Gluten-free",
+        eng_ethical:      "Ethical sourcing",
+        eng_clean:        "Clean label",
+        eng_fibre:        "Source of fibre",
+        eng_vegan:        "Vegan",
+        eng_natural:      "100% natural",
         concept_tag:      "The product",
         concept_title_1:  "Born of the date.",
         concept_title_2:  "Driven by taste.",
@@ -353,13 +395,16 @@
       es: {
         nav_cta:          "Únete",
         hero_badge:       "Lanzamiento finales de 2026",
-        hero_eyebrow:     "Barra snacking premium · Cold-Pressed · 40g",
         hero_sub:         "La primera barra snacking premium prensada en frío, nacida del dátil Deglet Nour. Un ligante natural, ingredientes excepcionales, cero compromisos.",
         hero_cta:         "Únete a la lista de espera",
-        badge_vegan:      "Vegano",
-        badge_gf:         "Sin gluten",
-        badge_cold:       "Cold-Pressed",
-        badge_clean:      "Clean label",
+        eng_tag:          "Nuestros compromisos",
+        eng_cold:         "Prensado en frío",
+        eng_gf:           "Sin gluten",
+        eng_ethical:      "Abastecimiento ético",
+        eng_clean:        "Clean label",
+        eng_fibre:        "Fuente de fibra",
+        eng_vegan:        "Vegano",
+        eng_natural:      "100% natural",
         concept_tag:      "El producto",
         concept_title_1:  "Nacida del dátil.",
         concept_title_2:  "Impulsada por el sabor.",
@@ -448,7 +493,7 @@
       });
     }, { threshold: 0.08 });
 
-    document.querySelectorAll('.gamme, .concept, .citation, .waitlist').forEach(el => {
+    document.querySelectorAll('.engagements, .gamme, .concept, .citation, .waitlist').forEach(el => {
       el.classList.add('reveal');
       observer.observe(el);
     });
