@@ -1,0 +1,888 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wiselee — The wise indulgence</title>
+  <meta name="description" content="Wiselee — Barres snacking premium à base de pâte de dattes, pressées à froid. Vegan · Sans gluten · Clean label · 100% naturelle. Lancement fin 2026." />
+  <meta property="og:title" content="Wiselee — The wise indulgence" />
+  <meta property="og:description" content="Le plaisir d'une pâtisserie, la franchise de 4 ingrédients. Barres premium pressées à froid. Lancement fin 2026." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="../assets/wiselee-photo-presentation-marque-phase1-v1.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ────────────── NAV ────────────── -->
+  <nav class="nav" id="nav">
+    <a href="#hero" class="nav-logo" aria-label="Wiselee">
+      <img src="../assets/wiselee-logo-primary-reverse.svg" alt="Wiselee" class="nav-logo-img" />
+    </a>
+    <div class="nav-right">
+      <div class="lang-switcher" role="group" aria-label="Langue / Language">
+        <button class="lang-btn active" data-lang="fr" aria-pressed="true">FR</button>
+        <span class="lang-sep" aria-hidden="true">|</span>
+        <button class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        <span class="lang-sep" aria-hidden="true">|</span>
+        <button class="lang-btn" data-lang="es" aria-pressed="false">ES</button>
+      </div>
+      <a href="#waitlist" class="nav-cta" data-i18n="nav_cta">Être prévenu·e</a>
+    </div>
+  </nav>
+
+  <!-- ────────────── HERO ────────────── -->
+  <section class="hero" id="hero">
+    <img
+      src="../assets/wiselee-photo-presentation-marque-phase1-v1.png"
+      alt="Wiselee — La gamme de barres premium ORIGINALS & BOTANICA"
+      class="hero-bg"
+    />
+    <div class="hero-scrim" aria-hidden="true"></div>
+    <div class="hero-content">
+      <span class="hero-prelaunch" data-i18n="hero_badge">Lancement fin 2026 · France &amp; Espagne</span>
+      <h1 class="hero-title">
+        The wise<br /><em>indulgence.</em>
+      </h1>
+      <p class="hero-sub" data-i18n="hero_sub">
+        Le plaisir d'une pâtisserie, la franchise de 4 ingrédients.
+        Née de la datte Deglet Nour, pressée à froid — jamais cuite, sans sirop.
+      </p>
+      <div class="hero-actions">
+        <a href="#waitlist" class="cta-btn" data-i18n="hero_cta">Rejoindre la liste d'attente</a>
+      </div>
+      <p class="hero-proof" data-i18n="hero_proof">Pressée à froid · Vegan · Sans gluten · Fabriquée en France</p>
+    </div>
+  </section>
+
+  <!-- ────────────── BANDE DE CONFIANCE ────────────── -->
+  <section class="trustbar" aria-label="Repères de confiance">
+    <ul class="trustbar-grid">
+      <li class="trust-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M3.5 6.5l17 11M20.5 6.5l-17 11"/></svg>
+        <span data-i18n="trust_1">Pressée à froid</span>
+      </li>
+      <li class="trust-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.2"/><path d="M12 7.2v9.6M7.2 12h9.6"/></svg>
+        <span data-i18n="trust_2">4–5 ingrédients</span>
+      </li>
+      <li class="trust-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.6-7-10.2A4.8 4.8 0 0 1 12 7a4.8 4.8 0 0 1 7 3.8C19 16.4 12 21 12 21Z"/></svg>
+        <span data-i18n="trust_3">Origines nommées</span>
+      </li>
+      <li class="trust-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5 4 6v6c0 5 3.4 8.2 8 9.5 4.6-1.3 8-4.5 8-9.5V6Z"/><path d="M9 12l2.2 2.2L15.4 10"/></svg>
+        <span data-i18n="trust_4">Fabriquée en France</span>
+      </li>
+      <li class="trust-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.2"/><path d="M8.4 12.2 11 14.8l4.6-5.2"/></svg>
+        <span data-i18n="trust_5">Marque déposée</span>
+      </li>
+    </ul>
+  </section>
+
+  <!-- ────────────── POURQUOI WISELEE (CONTRASTE) ────────────── -->
+  <section class="why" id="why">
+    <div class="section-inner">
+      <p class="section-tag" data-i18n="why_tag">Pourquoi Wiselee</p>
+      <h2 class="section-title why-title">
+        <span data-i18n="why_title_1">Ce qui nous sépare</span><br />
+        <em data-i18n="why_title_2">d'une barre ordinaire.</em>
+      </h2>
+
+      <div class="why-table">
+        <div class="why-head">
+          <span class="why-h-label" aria-hidden="true"></span>
+          <span class="why-h-ord" data-i18n="why_col_ord">Barre ordinaire</span>
+          <span class="why-h-wl">Wiselee</span>
+        </div>
+
+        <div class="why-row">
+          <span class="why-label" data-i18n="why_r1_label">Procédé</span>
+          <span class="why-ord" data-i18n="why_r1_ord">Cuite, parfois liée au sirop</span>
+          <span class="why-wl" data-i18n="why_r1_wl">Pressée à froid, jamais cuite</span>
+        </div>
+        <div class="why-row">
+          <span class="why-label" data-i18n="why_r2_label">Ingrédients</span>
+          <span class="why-ord" data-i18n="why_r2_ord">Listes longues, arômes ajoutés</span>
+          <span class="why-wl" data-i18n="why_r2_wl">4 à 5 ingrédients, rien de superflu</span>
+        </div>
+        <div class="why-row">
+          <span class="why-label" data-i18n="why_r3_label">Fruits secs</span>
+          <span class="why-ord" data-i18n="why_r3_ord">Origine anonyme</span>
+          <span class="why-wl" data-i18n="why_r3_wl">Origines nommées : Antep, Giresun</span>
+        </div>
+        <div class="why-row">
+          <span class="why-label" data-i18n="why_r4_label">Douceur</span>
+          <span class="why-ord" data-i18n="why_r4_ord">Sirops / sucres ajoutés</span>
+          <span class="why-wl" data-i18n="why_r4_wl">Sucres naturellement présents</span>
+        </div>
+        <div class="why-row">
+          <span class="why-label" data-i18n="why_r5_label">Intention</span>
+          <span class="why-ord" data-i18n="why_r5_ord">Barre « fonctionnelle »</span>
+          <span class="why-wl" data-i18n="why_r5_wl">Plaisir assumé, qualité pâtisserie</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ────────────── ENGAGEMENTS ────────────── -->
+  <section class="engagements" id="engagements">
+    <div class="section-inner">
+      <p class="section-tag eng-tag" data-i18n="eng_tag">Nos engagements</p>
+      <ul class="eng-grid">
+        <li class="eng-item">
+          <span class="eng-icon" aria-hidden="true">
+            <svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3v22M4.48 8.5l19.04 11M23.52 8.5l-19.04 11"/><path d="M11.8 5.2 14 3l2.2 2.2M11.8 22.8 14 25l2.2-2.2"/></svg>
+          </span>
+          <span class="eng-label" data-i18n="eng_cold">Pressé à froid</span>
+        </li>
+        <li class="eng-item">
+          <span class="eng-icon" aria-hidden="true">
+            <svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 22V9"/><path d="M14 12.2 10.6 10.3M14 12.2 17.4 10.3M14 16 10.6 14.1M14 16 17.4 14.1M14 19.8 10.6 17.9M14 19.8 17.4 17.9"/><path d="M6 6.5 22 21.5"/></svg>
+          </span>
+          <span class="eng-label" data-i18n="eng_gf">Sans gluten</span>
+        </li>
+        <li class="eng-item">
+          <span class="eng-icon" aria-hidden="true">
+            <svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 19.5v-5"/><path d="M14 14.5c0-3 2.1-5.1 5.1-5.1 0 3-2.1 5.1-5.1 5.1Z"/><path d="M14 16.2c0-2.6-1.9-4.5-4.5-4.5 0 2.6 1.9 4.5 4.5 4.5Z"/><path d="M6.8 17.5a7.2 7.2 0 0 0 14.4 0"/></svg>
+          </span>
+          <span class="eng-label" data-i18n="eng_ethical">Approvisionnement éthique</span>
+        </li>
+        <li class="eng-item">
+          <span class="eng-icon" aria-hidden="true">
+            <svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="5" width="18" height="18" rx="3.5"/><path d="M9.8 14.2 12.7 17 18.4 11"/></svg>
+          </span>
+          <span class="eng-label" data-i18n="eng_clean">Clean label</span>
+        </li>
+        <li class="eng-item">
+          <span class="eng-icon" aria-hidden="true">
+            <svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4.8c2.2 3-2.2 5.4 0 8.4s-2.2 5.4 0 8.4"/><path d="M14 4.8c2.2 3-2.2 5.4 0 8.4s-2.2 5.4 0 8.4"/><path d="M19 4.8c2.2 3-2.2 5.4 0 8.4s-2.2 5.4 0 8.4"/></svg>
+          </span>
+          <span class="eng-label" data-i18n="eng_fibre">Source de fibres</span>
+        </li>
+        <li class="eng-item">
+          <span class="eng-icon" aria-hidden="true">
+            <svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 21.5C7 12.8 13.8 6.5 22 6.5c0 8.7-6.8 15-15 15Z"/><path d="M10.5 18C13.4 14.6 16.8 11.8 20.2 10.2"/></svg>
+          </span>
+          <span class="eng-label" data-i18n="eng_vegan">Vegan</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ────────────── CONCEPT ────────────── -->
+  <section class="concept" id="concept">
+    <div class="section-inner concept-inner">
+      <p class="section-tag" data-i18n="concept_tag">Le produit</p>
+      <h2 class="section-title">
+        <span data-i18n="concept_title_1">Née de la datte.</span><br />
+        <em data-i18n="concept_title_2">Portée par le goût.</em>
+      </h2>
+      <div class="concept-cols">
+        <p class="concept-text" data-i18n="concept_p1">
+          Tout commence par la Deglet Nour — la reine des dattes, pressée à froid,
+          sans sirop ni cuisson. Un liant naturel qui libère la texture, concentre
+          la saveur, offre une douceur juste.
+        </p>
+        <p class="concept-text" data-i18n="concept_p2">
+          Sur cette base, 4 à 5 ingrédients — jamais plus. Chaque ajout est une décision,
+          pas un remplissage. Wiselee n'est pas une barre santé : c'est une barre de goût,
+          faite pour celles et ceux qui lisent les étiquettes.
+        </p>
+      </div>
+      <div class="concept-values">
+        <div class="value-item">
+          <span class="value-icon">◈</span>
+          <strong data-i18n="val1_title">Cold press</strong>
+          <p data-i18n="val1_desc">Aucune cuisson, aucun sirop. La saveur intacte.</p>
+        </div>
+        <div class="value-item">
+          <span class="value-icon">◈</span>
+          <strong data-i18n="val2_title">Ingrédients d'exception</strong>
+          <p data-i18n="val2_desc">Pistache d'Antep, noisette de Giresun, cacao brut, rose. Sélectionnés à la source.</p>
+        </div>
+        <div class="value-item">
+          <span class="value-icon">◈</span>
+          <strong data-i18n="val3_title">Clean label</strong>
+          <p data-i18n="val3_desc">4 à 5 ingrédients. Vegan. Sans gluten. Rien de superflu.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ────────────── GAMME ORIGINALS ────────────── -->
+  <section class="gamme originals" id="originals">
+    <div class="gamme-inner">
+      <div class="gamme-text">
+        <p class="gamme-tag" data-i18n="orig_tag">Gamme I</p>
+        <h2 class="gamme-name">ORIGINALS</h2>
+        <p class="gamme-pillar"><em data-i18n="orig_pillar">L'essentiel sublimé</em></p>
+        <p class="gamme-desc" data-i18n="orig_desc">
+          La datte comme âme. Les meilleurs fruits secs comme contrepoint.
+          Des accords épurés qui deviennent évidents à la première bouchée.
+        </p>
+        <ul class="sku-list">
+          <li>
+            <span class="sku-marker">O1</span>
+            <div>
+              <strong><span data-i18n="o1_name">Caramel Cajou & Fleur de sel</span></strong>
+              <span data-i18n="o1_ing">Cajou · Amande · Fleur de sel</span>
+            </div>
+          </li>
+          <li>
+            <span class="sku-marker">O2</span>
+            <div>
+              <strong><span data-i18n="o2_name">Cacao & Noisette</span></strong>
+              <span data-i18n="o2_ing">Noisette · Cacao cru · Fleur de sel</span>
+            </div>
+          </li>
+        </ul>
+        <p class="gamme-prov" data-i18n="orig_prov">Cajou · Amande · Noisette de Giresun · Cacao cru 72 % · Fleur de sel</p>
+      </div>
+      <div class="gamme-visual-col originals-visual-col">
+        <img
+          src="../assets/wiselee-planche-o1-o2-3d-engagements-v2.png"
+          alt="Wiselee Originals — O1 Caramel Cajou & Fleur de sel, O2 Cacao & Noisette"
+          class="board-img originals-img"
+        />
+      </div>
+    </div>
+  </section>
+
+  <!-- ────────────── GAMME BOTANICA ────────────── -->
+  <section class="gamme botanica" id="botanica">
+    <div class="gamme-inner reverse">
+      <div class="gamme-visual-col">
+        <img
+          src="../assets/wiselee-planche-b1-b2-botanica-3d-engagements-v3.png"
+          alt="Wiselee Botanica — B1 Rose, Litchi & Pistache, B2 Hibiscus, Framboise & Abricot"
+          class="board-img botanica-img"
+        />
+      </div>
+      <div class="gamme-text">
+        <p class="gamme-tag" data-i18n="bot_tag">Gamme II</p>
+        <h2 class="gamme-name">BOTANICA</h2>
+        <p class="gamme-pillar"><em data-i18n="bot_pillar">La délicatesse végétale</em></p>
+        <p class="gamme-desc" data-i18n="bot_desc">
+          À la frontière de la pâtisserie et du jardin. Des pétales, des eaux florales,
+          des fruits gorgés de soleil — composés avec la précision d'un parfumeur.
+        </p>
+        <ul class="sku-list">
+          <li>
+            <span class="sku-marker hero-sku">B1</span>
+            <div>
+              <strong>
+                <span data-i18n="b1_name">Rose, Litchi & Pistache</span>
+                <span class="hero-flag">✦ Hero</span>
+              </strong>
+              <span data-i18n="b1_ing">Pistache · Litchi · Rose</span>
+            </div>
+          </li>
+          <li>
+            <span class="sku-marker">B2</span>
+            <div>
+              <strong><span data-i18n="b2_name">Hibiscus, Framboise & Abricot</span></strong>
+              <span data-i18n="b2_ing">Abricot · Framboise · Hibiscus</span>
+            </div>
+          </li>
+        </ul>
+        <p class="gamme-prov" data-i18n="bot_prov">Pistache d'Antep · Litchi · Rose · Hibiscus · Framboise · Abricot</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ────────────── DEDANS / JAMAIS ────────────── -->
+  <section class="inside" id="inside">
+    <div class="section-inner">
+      <p class="section-tag light" data-i18n="inside_tag">Transparence</p>
+      <h2 class="inside-title">
+        <span data-i18n="inside_title_1">Ce qu'il y a dedans.</span><br />
+        <em data-i18n="inside_title_2">Ce qu'il n'y aura jamais.</em>
+      </h2>
+      <div class="inside-cols">
+        <div class="inside-card inside-yes">
+          <p class="inside-head" data-i18n="inside_head">Dedans</p>
+          <ul>
+            <li data-i18n="inside_1">Pâte de datte Deglet Nour</li>
+            <li data-i18n="inside_2">Fruits secs d'origine</li>
+            <li data-i18n="inside_3">Fleur de sel</li>
+            <li data-i18n="inside_4">Fleurs & fruits (Botanica)</li>
+            <li class="inside-punch" data-i18n="inside_5">Du vrai, c'est tout.</li>
+          </ul>
+        </div>
+        <div class="inside-card inside-no">
+          <p class="inside-head" data-i18n="never_head">Jamais</p>
+          <ul>
+            <li data-i18n="never_1">Cuisson</li>
+            <li data-i18n="never_2">Sirop ajouté</li>
+            <li data-i18n="never_3">Arômes artificiels</li>
+            <li data-i18n="never_4">Conservateurs</li>
+            <li data-i18n="never_5">Huile de palme</li>
+            <li data-i18n="never_6">Gluten</li>
+            <li data-i18n="never_7">Ingrédient animal</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ────────────── FAQ ────────────── -->
+  <section class="faq" id="faq">
+    <div class="section-inner faq-inner">
+      <p class="section-tag" data-i18n="faq_tag">FAQ</p>
+      <h2 class="section-title" data-i18n="faq_title">Vos questions, nos réponses.</h2>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary><span data-i18n="faq_q1">En quoi Wiselee est différente d'une barre aux dattes classique ?</span><span class="faq-chevron" aria-hidden="true"></span></summary>
+          <p data-i18n="faq_a1">Tout part de la pâte de datte Deglet Nour, pressée à froid — jamais cuite, sans sirop. Sur cette base, 4 à 5 ingrédients choisis à la source : pistache d'Antep, noisette de Giresun, cacao cru. Pas d'arômes, pas de listes à rallonge. Une barre pensée comme une pâtisserie, pas comme un complément.</p>
+        </details>
+        <details class="faq-item">
+          <summary><span data-i18n="faq_q2">Wiselee, c'est sain ?</span><span class="faq-chevron" aria-hidden="true"></span></summary>
+          <p data-i18n="faq_a2">Wiselee est une indulgence, pas un produit « santé ». Nos barres sont vegan, sans gluten, à clean label, et tirent leur douceur des fruits. Nous ne promettons pas de bienfaits miracles — nous promettons du goût, mieux composé.</p>
+        </details>
+        <details class="faq-item">
+          <summary><span data-i18n="faq_q3">Contiennent-elles du sucre ajouté ?</span><span class="faq-chevron" aria-hidden="true"></span></summary>
+          <p data-i18n="faq_a3">La douceur de nos barres vient des fruits eux-mêmes. Elles contiennent des sucres naturellement présents.</p>
+        </details>
+        <details class="faq-item">
+          <summary><span data-i18n="faq_q4">Où et comment sont-elles fabriquées ?</span><span class="faq-chevron" aria-hidden="true"></span></summary>
+          <p data-i18n="faq_a4">En France, dans un atelier partenaire spécialisé dans le pressage à froid. Ce procédé préserve la texture et la saveur, sans cuisson ni additifs.</p>
+        </details>
+        <details class="faq-item">
+          <summary><span data-i18n="faq_q5">Y a-t-il des allergènes ?</span><span class="faq-chevron" aria-hidden="true"></span></summary>
+          <p data-i18n="faq_a5">Nos barres contiennent des fruits à coque (amande, cajou, noisette, pistache selon les recettes). Elles sont vegan et sans gluten. La liste complète des allergènes figure sur chaque emballage.</p>
+        </details>
+        <details class="faq-item">
+          <summary><span data-i18n="faq_q6">Quand et où pourrai-je en acheter ?</span><span class="faq-chevron" aria-hidden="true"></span></summary>
+          <p data-i18n="faq_a6">Lancement fin 2026, d'abord en France et en Espagne — en vente directe sur ce site et chez une sélection d'épiceries fines. La liste d'attente est prévenue en avant-première.</p>
+        </details>
+        <details class="faq-item">
+          <summary><span data-i18n="faq_q7">Combien coûteront-elles ?</span><span class="faq-chevron" aria-hidden="true"></span></summary>
+          <p data-i18n="faq_a7">Le prix sera annoncé au lancement. Wiselee se positionne sur le segment premium : des ingrédients d'exception et un procédé exigeant.</p>
+        </details>
+        <details class="faq-item">
+          <summary><span data-i18n="faq_q8">Comment se conservent-elles ?</span><span class="faq-chevron" aria-hidden="true"></span></summary>
+          <p data-i18n="faq_a8">12 mois à température ambiante. Pas de chaîne du froid — juste une barre prête quand vous l'êtes.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ────────────── CITATION ────────────── -->
+  <section class="citation">
+    <div class="section-inner">
+      <blockquote class="main-quote">
+        <span data-i18n="quote_1">« L'indulgence n'a pas à se justifier.</span><br />
+        <em data-i18n="quote_2">Elle a juste à être méritée. »</em>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- ────────────── WAITLIST ────────────── -->
+  <section class="waitlist" id="waitlist">
+    <div class="section-inner waitlist-inner">
+      <p class="section-tag light" data-i18n="waitlist_tag">Lancement fin 2026</p>
+      <h2 class="waitlist-title">
+        <span data-i18n="waitlist_title_1">Soyez les premiers</span><br />
+        <em data-i18n="waitlist_title_2">à découvrir Wiselee.</em>
+      </h2>
+      <p class="waitlist-sub" data-i18n="waitlist_sub">
+        Rejoignez la liste et recevez, avant tout le monde : la date de lancement,
+        l'accès aux premières barres, et une offre d'ouverture réservée aux inscrits.
+      </p>
+      <ul class="waitlist-benefits">
+        <li><span class="wl-ben-icon" aria-hidden="true">✓</span><span data-i18n="wl_ben1">Prévenu·e en premier</span></li>
+        <li><span class="wl-ben-icon" aria-hidden="true">✓</span><span data-i18n="wl_ben2">Accès prioritaire</span></li>
+        <li><span class="wl-ben-icon" aria-hidden="true">✓</span><span data-i18n="wl_ben3">Offre d'ouverture</span></li>
+      </ul>
+      <form
+        class="waitlist-form"
+        id="waitlist-form"
+        action="https://api.web3forms.com/submit"
+        method="POST"
+      >
+        <input type="hidden" name="access_key" value="5978474b-e7d0-4727-8eb6-93c49d4a8747" />
+        <input type="hidden" name="subject" value="Wiselee — Nouvelle inscription liste d'attente" />
+        <input type="hidden" name="from_name" value="Wiselee Waitlist" />
+        <div class="form-row">
+          <input
+            type="email"
+            name="email"
+            class="form-input"
+            required
+            autocomplete="email"
+            data-i18n-placeholder="form_placeholder"
+            placeholder="Votre adresse email"
+          />
+          <button type="submit" class="cta-btn form-submit" data-i18n="form_submit">
+            Je m'inscris
+          </button>
+        </div>
+        <p class="form-note" data-i18n="form_note">Aucun spam. Désabonnement en un clic.</p>
+        <p class="form-success" id="form-success" hidden data-i18n="form_success">
+          ✓ Merci — nous vous contacterons en avant-première.
+        </p>
+      </form>
+    </div>
+    <div class="waitlist-deco" aria-hidden="true">
+      <div class="waitlist-circle"></div>
+      <div class="waitlist-circle-2"></div>
+    </div>
+  </section>
+
+  <!-- ────────────── FOOTER ────────────── -->
+  <footer class="footer">
+    <div class="footer-main">
+      <img src="../assets/wiselee-logo-primary-reverse.svg" alt="Wiselee" class="footer-logo-img" />
+      <span class="footer-claim">Cold-Pressed · Vegan · Gluten-Free · 100% Natural · Clean Label</span>
+    </div>
+    <nav class="footer-links" aria-label="Liens">
+      <a href="https://instagram.com" target="_blank" rel="noopener" data-i18n="footer_social">Instagram</a>
+      <a href="mailto:hello@eatwiselee.com" data-i18n="footer_contact">Contact</a>
+      <a href="#" data-i18n="footer_legal">Mentions légales</a>
+    </nav>
+    <span class="footer-copy">© 2026 Wiselee — The wise indulgence</span>
+  </footer>
+
+  <!-- ────────────── SCRIPTS ────────────── -->
+  <script>
+    /* ─── TRANSLATIONS ──────────────────────────────────────── */
+    const T = {
+      fr: {
+        nav_cta:          "Être prévenu·e",
+        hero_badge:       "Lancement fin 2026 · France & Espagne",
+        hero_sub:         "Le plaisir d'une pâtisserie, la franchise de 4 ingrédients. Née de la datte Deglet Nour, pressée à froid — jamais cuite, sans sirop.",
+        hero_cta:         "Rejoindre la liste d'attente",
+        hero_proof:       "Pressée à froid · Vegan · Sans gluten · Fabriquée en France",
+        trust_1:          "Pressée à froid",
+        trust_2:          "4–5 ingrédients",
+        trust_3:          "Origines nommées",
+        trust_4:          "Fabriquée en France",
+        trust_5:          "Marque déposée",
+        why_tag:          "Pourquoi Wiselee",
+        why_title_1:      "Ce qui nous sépare",
+        why_title_2:      "d'une barre ordinaire.",
+        why_col_ord:      "Barre ordinaire",
+        why_r1_label:     "Procédé",
+        why_r1_ord:       "Cuite, parfois liée au sirop",
+        why_r1_wl:        "Pressée à froid, jamais cuite",
+        why_r2_label:     "Ingrédients",
+        why_r2_ord:       "Listes longues, arômes ajoutés",
+        why_r2_wl:        "4 à 5 ingrédients, rien de superflu",
+        why_r3_label:     "Fruits secs",
+        why_r3_ord:       "Origine anonyme",
+        why_r3_wl:        "Origines nommées : Antep, Giresun",
+        why_r4_label:     "Douceur",
+        why_r4_ord:       "Sirops / sucres ajoutés",
+        why_r4_wl:        "Sucres naturellement présents",
+        why_r5_label:     "Intention",
+        why_r5_ord:       "Barre « fonctionnelle »",
+        why_r5_wl:        "Plaisir assumé, qualité pâtisserie",
+        eng_tag:          "Nos engagements",
+        eng_cold:         "Pressé à froid",
+        eng_gf:           "Sans gluten",
+        eng_ethical:      "Approvisionnement éthique",
+        eng_clean:        "Clean label",
+        eng_fibre:        "Source de fibres",
+        eng_vegan:        "Vegan",
+        concept_tag:      "Le produit",
+        concept_title_1:  "Née de la datte.",
+        concept_title_2:  "Portée par le goût.",
+        concept_p1:       "Tout commence par la Deglet Nour — la reine des dattes, pressée à froid, sans sirop ni cuisson. Un liant naturel qui libère la texture, concentre la saveur, offre une douceur juste.",
+        concept_p2:       "Sur cette base, 4 à 5 ingrédients — jamais plus. Chaque ajout est une décision, pas un remplissage. Wiselee n'est pas une barre santé : c'est une barre de goût, faite pour celles et ceux qui lisent les étiquettes.",
+        val1_title:       "Cold press",
+        val1_desc:        "Aucune cuisson, aucun sirop. La saveur intacte.",
+        val2_title:       "Ingrédients d'exception",
+        val2_desc:        "Pistache d'Antep, noisette de Giresun, cacao brut, rose. Sélectionnés à la source.",
+        val3_title:       "Clean label",
+        val3_desc:        "4 à 5 ingrédients. Vegan. Sans gluten. Rien de superflu.",
+        orig_tag:         "Gamme I",
+        orig_pillar:      "L'essentiel sublimé",
+        orig_desc:        "La datte comme âme. Les meilleurs fruits secs comme contrepoint. Des accords épurés qui deviennent évidents à la première bouchée.",
+        o1_name:          "Caramel Cajou & Fleur de sel",
+        o1_ing:           "Cajou · Amande · Fleur de sel",
+        o2_name:          "Cacao & Noisette",
+        o2_ing:           "Noisette · Cacao cru · Fleur de sel",
+        orig_prov:        "Cajou · Amande · Noisette de Giresun · Cacao cru 72 % · Fleur de sel",
+        bot_tag:          "Gamme II",
+        bot_pillar:       "La délicatesse végétale",
+        bot_desc:         "À la frontière de la pâtisserie et du jardin. Des pétales, des eaux florales, des fruits gorgés de soleil — composés avec la précision d'un parfumeur.",
+        b1_name:          "Rose, Litchi & Pistache",
+        b1_ing:           "Pistache · Litchi · Rose",
+        b2_name:          "Hibiscus, Framboise & Abricot",
+        b2_ing:           "Abricot · Framboise · Hibiscus",
+        bot_prov:         "Pistache d'Antep · Litchi · Rose · Hibiscus · Framboise · Abricot",
+        inside_tag:       "Transparence",
+        inside_title_1:   "Ce qu'il y a dedans.",
+        inside_title_2:   "Ce qu'il n'y aura jamais.",
+        inside_head:      "Dedans",
+        inside_1:         "Pâte de datte Deglet Nour",
+        inside_2:         "Fruits secs d'origine",
+        inside_3:         "Fleur de sel",
+        inside_4:         "Fleurs & fruits (Botanica)",
+        inside_5:         "Du vrai, c'est tout.",
+        never_head:       "Jamais",
+        never_1:          "Cuisson",
+        never_2:          "Sirop ajouté",
+        never_3:          "Arômes artificiels",
+        never_4:          "Conservateurs",
+        never_5:          "Huile de palme",
+        never_6:          "Gluten",
+        never_7:          "Ingrédient animal",
+        faq_tag:          "FAQ",
+        faq_title:        "Vos questions, nos réponses.",
+        faq_q1:           "En quoi Wiselee est différente d'une barre aux dattes classique ?",
+        faq_a1:           "Tout part de la pâte de datte Deglet Nour, pressée à froid — jamais cuite, sans sirop. Sur cette base, 4 à 5 ingrédients choisis à la source : pistache d'Antep, noisette de Giresun, cacao cru. Pas d'arômes, pas de listes à rallonge. Une barre pensée comme une pâtisserie, pas comme un complément.",
+        faq_q2:           "Wiselee, c'est sain ?",
+        faq_a2:           "Wiselee est une indulgence, pas un produit « santé ». Nos barres sont vegan, sans gluten, à clean label, et tirent leur douceur des fruits. Nous ne promettons pas de bienfaits miracles — nous promettons du goût, mieux composé.",
+        faq_q3:           "Contiennent-elles du sucre ajouté ?",
+        faq_a3:           "La douceur de nos barres vient des fruits eux-mêmes. Elles contiennent des sucres naturellement présents.",
+        faq_q4:           "Où et comment sont-elles fabriquées ?",
+        faq_a4:           "En France, dans un atelier partenaire spécialisé dans le pressage à froid. Ce procédé préserve la texture et la saveur, sans cuisson ni additifs.",
+        faq_q5:           "Y a-t-il des allergènes ?",
+        faq_a5:           "Nos barres contiennent des fruits à coque (amande, cajou, noisette, pistache selon les recettes). Elles sont vegan et sans gluten. La liste complète des allergènes figure sur chaque emballage.",
+        faq_q6:           "Quand et où pourrai-je en acheter ?",
+        faq_a6:           "Lancement fin 2026, d'abord en France et en Espagne — en vente directe sur ce site et chez une sélection d'épiceries fines. La liste d'attente est prévenue en avant-première.",
+        faq_q7:           "Combien coûteront-elles ?",
+        faq_a7:           "Le prix sera annoncé au lancement. Wiselee se positionne sur le segment premium : des ingrédients d'exception et un procédé exigeant.",
+        faq_q8:           "Comment se conservent-elles ?",
+        faq_a8:           "12 mois à température ambiante. Pas de chaîne du froid — juste une barre prête quand vous l'êtes.",
+        quote_1:          "« L'indulgence n'a pas à se justifier.",
+        quote_2:          "Elle a juste à être méritée. »",
+        waitlist_tag:     "Lancement fin 2026",
+        waitlist_title_1: "Soyez les premiers",
+        waitlist_title_2: "à découvrir Wiselee.",
+        waitlist_sub:     "Rejoignez la liste et recevez, avant tout le monde : la date de lancement, l'accès aux premières barres, et une offre d'ouverture réservée aux inscrits.",
+        wl_ben1:          "Prévenu·e en premier",
+        wl_ben2:          "Accès prioritaire",
+        wl_ben3:          "Offre d'ouverture",
+        form_placeholder: "Votre adresse email",
+        form_submit:      "Je m'inscris",
+        form_note:        "Aucun spam. Désabonnement en un clic.",
+        form_success:     "✓ Merci — nous vous contacterons en avant-première.",
+        footer_social:    "Instagram",
+        footer_contact:   "Contact",
+        footer_legal:     "Mentions légales",
+      },
+      en: {
+        nav_cta:          "Join the waitlist",
+        hero_badge:       "Launching late 2026 · France & Spain",
+        hero_sub:         "Patisserie pleasure, the honesty of four ingredients. Born from the Deglet Nour date, cold-pressed — never cooked, no syrup.",
+        hero_cta:         "Join the waitlist",
+        hero_proof:       "Cold-pressed · Vegan · Gluten-free · Made in France",
+        trust_1:          "Cold-pressed",
+        trust_2:          "4–5 ingredients",
+        trust_3:          "Named origins",
+        trust_4:          "Made in France",
+        trust_5:          "Registered trademark",
+        why_tag:          "Why Wiselee",
+        why_title_1:      "What sets us apart",
+        why_title_2:      "from an ordinary bar.",
+        why_col_ord:      "Ordinary bar",
+        why_r1_label:     "Process",
+        why_r1_ord:       "Cooked, often syrup-bound",
+        why_r1_wl:        "Cold-pressed, never cooked",
+        why_r2_label:     "Ingredients",
+        why_r2_ord:       "Long lists, added flavourings",
+        why_r2_wl:        "4–5 ingredients, nothing surplus",
+        why_r3_label:     "Nuts",
+        why_r3_ord:       "Anonymous origin",
+        why_r3_wl:        "Named origins: Antep, Giresun",
+        why_r4_label:     "Sweetness",
+        why_r4_ord:       "Added syrups / sugars",
+        why_r4_wl:        "Naturally occurring sugars",
+        why_r5_label:     "Intent",
+        why_r5_ord:       "A “functional” bar",
+        why_r5_wl:        "Owned indulgence, patisserie quality",
+        eng_tag:          "Our commitments",
+        eng_cold:         "Cold-Pressed",
+        eng_gf:           "Gluten-free",
+        eng_ethical:      "Ethical sourcing",
+        eng_clean:        "Clean label",
+        eng_fibre:        "Source of fibre",
+        eng_vegan:        "Vegan",
+        concept_tag:      "The product",
+        concept_title_1:  "Born of the date.",
+        concept_title_2:  "Driven by taste.",
+        concept_p1:       "It all starts with Deglet Nour — the queen of dates, cold-pressed, no syrups, no heat. A natural binder that unlocks texture, concentrates flavour, delivers balanced sweetness.",
+        concept_p2:       "On that base, four to five ingredients — never more. Every addition is a decision, not a filler. Wiselee isn't a health bar: it's a taste bar, made for people who read the label.",
+        val1_title:       "Cold press",
+        val1_desc:        "No cooking, no syrup. The flavour is intact.",
+        val2_title:       "Exceptional ingredients",
+        val2_desc:        "Antep pistachio, Giresun hazelnut, raw cacao, rose. Sourced at origin.",
+        val3_title:       "Clean label",
+        val3_desc:        "4 to 5 ingredients. Vegan. Gluten-free. Nothing unnecessary.",
+        orig_tag:         "Range I",
+        orig_pillar:      "The essential, elevated",
+        orig_desc:        "The date as the soul. The finest nuts as counterpoint. Simple, deliberate combinations that become obvious from the first bite.",
+        o1_name:          "Caramel Cashew & Fleur de sel",
+        o1_ing:           "Cashew · Almond · Fleur de sel",
+        o2_name:          "Cacao & Hazelnut",
+        o2_ing:           "Hazelnut · Raw cacao · Fleur de sel",
+        orig_prov:        "Cashew · Almond · Giresun hazelnut · 72% raw cacao · Fleur de sel",
+        bot_tag:          "Range II",
+        bot_pillar:       "Botanical delicacy",
+        bot_desc:         "Where patisserie meets the garden. Petals, floral waters, sun-drenched fruits — crafted with a perfumer's precision.",
+        b1_name:          "Rose, Lychee & Pistachio",
+        b1_ing:           "Pistachio · Lychee · Rose",
+        b2_name:          "Hibiscus, Raspberry & Apricot",
+        b2_ing:           "Apricot · Raspberry · Hibiscus",
+        bot_prov:         "Antep pistachio · Lychee · Rose · Hibiscus · Raspberry · Apricot",
+        inside_tag:       "Transparency",
+        inside_title_1:   "What's inside.",
+        inside_title_2:   "What never will be.",
+        inside_head:      "Inside",
+        inside_1:         "Deglet Nour date paste",
+        inside_2:         "Origin-sourced nuts",
+        inside_3:         "Fleur de sel",
+        inside_4:         "Flowers & fruit (Botanica)",
+        inside_5:         "Real food, that's it.",
+        never_head:       "Never",
+        never_1:          "Cooking",
+        never_2:          "Added syrup",
+        never_3:          "Artificial flavourings",
+        never_4:          "Preservatives",
+        never_5:          "Palm oil",
+        never_6:          "Gluten",
+        never_7:          "Anything animal",
+        faq_tag:          "FAQ",
+        faq_title:        "Your questions, answered.",
+        faq_q1:           "How is Wiselee different from a classic date bar?",
+        faq_a1:           "It all starts with cold-pressed Deglet Nour date paste — never cooked, no syrup. On that base, four to five ingredients chosen at source: Antep pistachio, Giresun hazelnut, raw cacao. No flavourings, no endless lists. A bar designed like patisserie, not like a supplement.",
+        faq_q2:           "Is Wiselee healthy?",
+        faq_a2:           "Wiselee is an indulgence, not a “health” product. Our bars are vegan, gluten-free, clean-label, and draw their sweetness from fruit. We don't promise miracle benefits — we promise taste, better composed.",
+        faq_q3:           "Do they contain added sugar?",
+        faq_a3:           "The sweetness of our bars comes from the fruit itself. They contain naturally occurring sugars.",
+        faq_q4:           "Where and how are they made?",
+        faq_a4:           "In France, with a partner workshop specialised in cold-pressing. The process preserves texture and flavour, with no cooking and no additives.",
+        faq_q5:           "Are there allergens?",
+        faq_a5:           "Our bars contain tree nuts (almond, cashew, hazelnut, pistachio depending on the recipe). They are vegan and gluten-free. The full allergen list appears on every pack.",
+        faq_q6:           "When and where can I buy them?",
+        faq_a6:           "Launching late 2026, first in France and Spain — direct on this site and at selected fine-food stores. The waitlist is notified first.",
+        faq_q7:           "How much will they cost?",
+        faq_a7:           "Pricing will be announced at launch. Wiselee sits in the premium segment: exceptional ingredients and a demanding process.",
+        faq_q8:           "How are they stored?",
+        faq_a8:           "12 months at room temperature. No cold chain — just a bar ready when you are.",
+        quote_1:          "« Indulgence needs no justification.",
+        quote_2:          "It just needs to be deserved. »",
+        waitlist_tag:     "Launching late 2026",
+        waitlist_title_1: "Be among the first",
+        waitlist_title_2: "to discover Wiselee.",
+        waitlist_sub:     "Join the list and get, before anyone else: the launch date, first access to the bars, and an opening offer for members only.",
+        wl_ben1:          "Notified first",
+        wl_ben2:          "Priority access",
+        wl_ben3:          "Opening offer",
+        form_placeholder: "Your email address",
+        form_submit:      "Notify me",
+        form_note:        "No spam. Unsubscribe anytime.",
+        form_success:     "✓ Thank you — we will reach out before anyone else.",
+        footer_social:    "Instagram",
+        footer_contact:   "Contact",
+        footer_legal:     "Legal notice",
+      },
+      es: {
+        nav_cta:          "Únete",
+        hero_badge:       "Lanzamiento finales de 2026 · Francia y España",
+        hero_sub:         "El placer de una pastelería, la franqueza de cuatro ingredientes. Nacida del dátil Deglet Nour, prensada en frío — nunca cocida, sin jarabe.",
+        hero_cta:         "Únete a la lista de espera",
+        hero_proof:       "Prensada en frío · Vegana · Sin gluten · Hecha en Francia",
+        trust_1:          "Prensada en frío",
+        trust_2:          "4–5 ingredientes",
+        trust_3:          "Orígenes con nombre",
+        trust_4:          "Hecha en Francia",
+        trust_5:          "Marca registrada",
+        why_tag:          "Por qué Wiselee",
+        why_title_1:      "Lo que nos separa",
+        why_title_2:      "de una barra cualquiera.",
+        why_col_ord:      "Barra cualquiera",
+        why_r1_label:     "Proceso",
+        why_r1_ord:       "Cocida, a menudo ligada con jarabe",
+        why_r1_wl:        "Prensada en frío, nunca cocida",
+        why_r2_label:     "Ingredientes",
+        why_r2_ord:       "Listas largas, aromas añadidos",
+        why_r2_wl:        "4–5 ingredientes, nada superfluo",
+        why_r3_label:     "Frutos secos",
+        why_r3_ord:       "Origen anónimo",
+        why_r3_wl:        "Orígenes con nombre: Antep, Giresun",
+        why_r4_label:     "Dulzor",
+        why_r4_ord:       "Jarabes / azúcares añadidos",
+        why_r4_wl:        "Azúcares naturalmente presentes",
+        why_r5_label:     "Intención",
+        why_r5_ord:       "Barra “funcional”",
+        why_r5_wl:        "Indulgencia asumida, calidad pastelería",
+        eng_tag:          "Nuestros compromisos",
+        eng_cold:         "Prensado en frío",
+        eng_gf:           "Sin gluten",
+        eng_ethical:      "Abastecimiento ético",
+        eng_clean:        "Clean label",
+        eng_fibre:        "Fuente de fibra",
+        eng_vegan:        "Vegano",
+        concept_tag:      "El producto",
+        concept_title_1:  "Nacida del dátil.",
+        concept_title_2:  "Impulsada por el sabor.",
+        concept_p1:       "Todo comienza con el Deglet Nour — la reina de los dátiles, prensado en frío, sin jarabes ni cocción. Un ligante natural que libera la textura, concentra el sabor, ofrece una dulzura equilibrada.",
+        concept_p2:       "Sobre esta base, de 4 a 5 ingredientes — nunca más. Cada añadido es una decisión, no un relleno. Wiselee no es una barra de salud: es una barra de sabor, para quienes leen la etiqueta.",
+        val1_title:       "Cold press",
+        val1_desc:        "Sin cocción, sin jarabe. El sabor intacto.",
+        val2_title:       "Ingredientes excepcionales",
+        val2_desc:        "Pistacho de Antep, avellana de Giresun, cacao crudo, rosa. Seleccionados en origen.",
+        val3_title:       "Clean label",
+        val3_desc:        "4 a 5 ingredientes. Vegano. Sin gluten. Nada superfluo.",
+        orig_tag:         "Gama I",
+        orig_pillar:      "Lo esencial, sublimado",
+        orig_desc:        "El dátil como alma. Los mejores frutos secos como contrapunto. Combinaciones depuradas que se vuelven evidentes en el primer bocado.",
+        o1_name:          "Caramelo Anacardo & Flor de sal",
+        o1_ing:           "Anacardo · Almendra · Flor de sal",
+        o2_name:          "Cacao & Avellana",
+        o2_ing:           "Avellana · Cacao crudo · Flor de sal",
+        orig_prov:        "Anacardo · Almendra · Avellana de Giresun · Cacao crudo 72 % · Flor de sal",
+        bot_tag:          "Gama II",
+        bot_pillar:       "La delicadeza botánica",
+        bot_desc:         "En la frontera entre la pastelería y el jardín. Pétalos, aguas florales, frutas bañadas de sol — compuestos con la precisión de un perfumista.",
+        b1_name:          "Rosa, Lichi & Pistacho",
+        b1_ing:           "Pistacho · Lichi · Rosa",
+        b2_name:          "Hibisco, Frambuesa & Albaricoque",
+        b2_ing:           "Albaricoque · Frambuesa · Hibisco",
+        bot_prov:         "Pistacho de Antep · Lichi · Rosa · Hibisco · Frambuesa · Albaricoque",
+        inside_tag:       "Transparencia",
+        inside_title_1:   "Lo que lleva dentro.",
+        inside_title_2:   "Lo que nunca llevará.",
+        inside_head:      "Dentro",
+        inside_1:         "Pasta de dátil Deglet Nour",
+        inside_2:         "Frutos secos de origen",
+        inside_3:         "Flor de sal",
+        inside_4:         "Flores y frutas (Botanica)",
+        inside_5:         "Comida de verdad, nada más.",
+        never_head:       "Nunca",
+        never_1:          "Cocción",
+        never_2:          "Jarabe añadido",
+        never_3:          "Aromas artificiales",
+        never_4:          "Conservantes",
+        never_5:          "Aceite de palma",
+        never_6:          "Gluten",
+        never_7:          "Ingrediente animal",
+        faq_tag:          "FAQ",
+        faq_title:        "Tus preguntas, respondidas.",
+        faq_q1:           "¿En qué se diferencia Wiselee de una barra de dátiles clásica?",
+        faq_a1:           "Todo parte de la pasta de dátil Deglet Nour, prensada en frío — nunca cocida, sin jarabe. Sobre esa base, de 4 a 5 ingredientes elegidos en origen: pistacho de Antep, avellana de Giresun, cacao crudo. Sin aromas, sin listas interminables. Una barra pensada como pastelería, no como suplemento.",
+        faq_q2:           "¿Wiselee es saludable?",
+        faq_a2:           "Wiselee es una indulgencia, no un producto «saludable». Nuestras barras son veganas, sin gluten, clean label, y su dulzor viene de la fruta. No prometemos beneficios milagrosos — prometemos sabor, mejor compuesto.",
+        faq_q3:           "¿Contienen azúcar añadido?",
+        faq_a3:           "El dulzor de nuestras barras viene de la propia fruta. Contienen azúcares naturalmente presentes.",
+        faq_q4:           "¿Dónde y cómo se fabrican?",
+        faq_a4:           "En Francia, en un taller asociado especializado en el prensado en frío. El proceso preserva la textura y el sabor, sin cocción ni aditivos.",
+        faq_q5:           "¿Hay alérgenos?",
+        faq_a5:           "Nuestras barras contienen frutos de cáscara (almendra, anacardo, avellana, pistacho según la receta). Son veganas y sin gluten. La lista completa de alérgenos figura en cada envase.",
+        faq_q6:           "¿Cuándo y dónde podré comprarlas?",
+        faq_a6:           "Lanzamiento a finales de 2026, primero en Francia y España — venta directa en este sitio y en una selección de tiendas gourmet. La lista de espera se avisa primero.",
+        faq_q7:           "¿Cuánto costarán?",
+        faq_a7:           "El precio se anunciará en el lanzamiento. Wiselee se sitúa en el segmento premium: ingredientes excepcionales y un proceso exigente.",
+        faq_q8:           "¿Cómo se conservan?",
+        faq_a8:           "12 meses a temperatura ambiente. Sin cadena de frío — solo una barra lista cuando tú lo estés.",
+        quote_1:          "« La indulgencia no necesita justificación.",
+        quote_2:          "Solo necesita ser merecida. »",
+        waitlist_tag:     "Lanzamiento finales de 2026",
+        waitlist_title_1: "Sé de los primeros",
+        waitlist_title_2: "en descubrir Wiselee.",
+        waitlist_sub:     "Únete a la lista y recibe, antes que nadie: la fecha de lanzamiento, el primer acceso a las barras y una oferta de apertura solo para inscritos.",
+        wl_ben1:          "Avisado primero",
+        wl_ben2:          "Acceso prioritario",
+        wl_ben3:          "Oferta de apertura",
+        form_placeholder: "Tu dirección de email",
+        form_submit:      "Apuntarme",
+        form_note:        "Sin spam. Baja en un clic.",
+        form_success:     "✓ Gracias — te avisaremos antes que a nadie.",
+        footer_social:    "Instagram",
+        footer_contact:   "Contacto",
+        footer_legal:     "Aviso legal",
+      },
+    };
+
+    /* ─── APPLY LANGUAGE ─────────────────────────────────────── */
+    let currentLang = localStorage.getItem('wl_lang') || 'fr';
+
+    function applyLang(lang) {
+      const t = T[lang];
+      if (!t) return;
+      currentLang = lang;
+      localStorage.setItem('wl_lang', lang);
+      document.documentElement.lang = lang;
+
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.dataset.i18n;
+        if (t[key] !== undefined) el.textContent = t[key];
+      });
+
+      document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
+        const key = el.dataset.i18nPlaceholder;
+        if (t[key] !== undefined) el.placeholder = t[key];
+      });
+
+      document.querySelectorAll('.lang-btn').forEach(btn => {
+        const active = btn.dataset.lang === lang;
+        btn.classList.toggle('active', active);
+        btn.setAttribute('aria-pressed', String(active));
+      });
+    }
+
+    /* ─── LANG SWITCHER ─────────────────────────────────────── */
+    document.querySelectorAll('.lang-btn').forEach(btn => {
+      btn.addEventListener('click', () => applyLang(btn.dataset.lang));
+    });
+
+    applyLang(currentLang);
+
+    /* ─── STICKY NAV ─────────────────────────────────────────── */
+    const nav = document.getElementById('nav');
+    window.addEventListener('scroll', () => {
+      nav.classList.toggle('nav-scrolled', window.scrollY > 60);
+    }, { passive: true });
+
+    /* ─── SCROLL REVEAL ─────────────────────────────────────── */
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.08 });
+
+    document.querySelectorAll('.engagements, .gamme, .concept, .citation, .waitlist, .why, .inside, .faq, .trustbar').forEach(el => {
+      el.classList.add('reveal');
+      observer.observe(el);
+    });
+
+    /* ─── WAITLIST FORM ─────────────────────────────────────── */
+    const form = document.getElementById('waitlist-form');
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const btn = form.querySelector('.form-submit');
+      btn.disabled = true;
+
+      const action = form.action;
+      const showSuccess = () => {
+        document.getElementById('form-success').hidden = false;
+        form.querySelector('.form-row').hidden = true;
+        form.querySelector('.form-note').hidden = true;
+      };
+
+      try {
+        const res = await fetch(action, {
+          method: 'POST',
+          body: new FormData(form),
+          headers: { 'Accept': 'application/json' },
+        });
+        if (res.ok) showSuccess();
+        else btn.disabled = false;
+      } catch {
+        showSuccess();
+      }
+    });
+  </script>
+
+</body>
+</html>
